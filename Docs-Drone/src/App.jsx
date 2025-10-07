@@ -1,0 +1,16 @@
+import React from 'react'
+import Foreground from './component/Foreground'
+
+function App() {
+  return (
+    
+    <div className=' relative w-full h-screen z-[2] bg-zinc-800'>
+      <div className=' absolute top-[5%] w-full py-10 flex justify-center text-zinc-6 00 font-semibold'>problem</div>
+      <h1 className=' absolute top-1/2 left-1/2 -translate-x-[50%] -translate-y -[50%] text-[13vw] leading-none tracking-tighter font-semibold text-zinc-900'>Docs.</h1>
+      <Foreground />
+    </div>
+
+  )
+}
+
+export default App  
